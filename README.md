@@ -21,7 +21,7 @@ The repository is structured around the five core concepts of geospatial data sc
 ### 3. 🖱️ Interactive Maps
 - **Topic:** Dynamic and interactive data visualizations.
 - **Key Concepts:** Building web-based interactive maps using `Folium`, creating heatmaps, choropleth maps, marker clusters, and tooltips.
-- **Exercise Notebook:** *(To be added)*
+- **Exercise Notebook:** [urban-safety-planner-in-japan.ipynb](file:///c:/Users/nisha/OneDrive/Desktop/Geospatial%20Analysis/urban-safety-planner-in-japan.ipynb) — Analyzing earthquake magnitude/depth and population density in Japan to recommend prefectures for extra earthquake reinforcement.
 
 ### 4. 🛠️ Manipulating Geospatial Data
 - **Topic:** Geocoding and spatial relationships.
@@ -64,11 +64,11 @@ pip install pandas geopandas folium shapely geopy matplotlib
 
 - [x] **Your First Map** (Completed)
 - [x] **Coordinate Reference Systems** (Completed)
-- [ ] **Interactive Maps** (Not Started)
+- [x] **Interactive Maps** (Completed)
 - [ ] **Manipulating Geospatial Data** (Not Started)
 - [ ] **Proximity Analysis** (Not Started)
 
-*Current overall course completion: **40%*** 🎓
+*Current overall course completion: **60%*** 🎓
 
 ---
 
