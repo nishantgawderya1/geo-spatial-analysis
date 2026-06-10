@@ -30,9 +30,9 @@ Here are the real-world problems solved in this playground:
 * **Goal:** Build zoomable maps with interactive data layers using `folium`.
 * **Exercise:** Overlaid historical earthquake magnitudes with prefecture population densities to recommend locations in Japan needing structural reinforcement (e.g., Tokyo, Osaka, Kanagawa).
 
-### 4. Manipulating Geospatial Data (Geocoding & Spatial Joins)
+### 4. [manipulating-geospatial-data.ipynb](file:///c:/Users/nisha/OneDrive/Desktop/Geospatial%20Analysis/manipulating-geospatial-data.ipynb) (Geocoding & Spatial Joins)
 * **Goal:** Convert address strings into GPS coordinates and merge datasets based on geographic overlap.
-* **Exercise:** *(Pending)*
+* **Exercise:** Acted as a Starbucks analyst identifying promising locations for new Reserve Roasteries in California. Geocoded missing Berkeley store coordinates and performed an inner spatial join (`sjoin`) between store coordinates and target county polygons.
 
 ### 5. [proximity-analysis.ipynb](file:///c:/Users/nisha/OneDrive/Desktop/Geospatial%20Analysis/proximity-analysis.ipynb) (Proximity Analysis)
 * **Goal:** Calculate straight-line distances, map buffer zones, and find nearest neighbors.
@@ -45,7 +45,7 @@ Here are the real-world problems solved in this playground:
 - [x] **Module 1: Your First Map** (Philippines Loans)
 - [x] **Module 2: CRS & Projections** (Purple Martin Migration)
 - [x] **Module 3: Interactive Maps** (Japan Earthquakes)
-- [ ] **Module 4: Geocoding & Spatial Joins**
+- [x] **Module 4: Geocoding & Spatial Joins** (California Starbucks Roasteries)
 - [x] **Module 5: Proximity Analysis** (NYC Hospital Coverage)
 
-*Overall Completion: **80%** (4 out of 5 modules)* 🎓
+*Overall Completion: **100%** (All 5 modules completed!)* 🎓
